@@ -345,7 +345,7 @@ libqt6core6t64                  6.8.2+dfsg-9+deb13u2                  deb
 libqt6dbus6                     6.8.2+dfsg-9+deb13u2                  deb       
 libqt6gui6                      6.8.2+dfsg-9+deb13u2                  deb       
 libreadline8t64                 8.2-6                                 deb       
-librewolf                       161.0.1-1                             deb       
+librewolf                       162.0-1                               deb       
 librtmp1                        2.4+20151223.gitfa8646d.1-2+b5        deb       
 libsamplerate0                  0.2.2-4+b2                            deb       
 libsasl2-2                      2.1.28+dfsg1-9                        deb       
